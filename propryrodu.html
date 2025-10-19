@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ПРИРОДА — Навчально-пізнавальний сайт</title>
+  <style>
+    :root{
+      --bg:#f6fbf6;
+      --card:#ffffff;
+      --accent:#2f8f4a;
+      --muted:#6b6b6b;
+      --accent-2:#6fbf73;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eaf6ea);color:#222}
+    header{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;padding:18px 20px;border-bottom:4px solid rgba(0,0,0,0.06)}
+    .container{max-width:1000px;margin:20px auto;padding:0 16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:10px;background:rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{margin-left:auto}
+    .menu{display:flex;gap:12px;align-items:center}
+    a.navlink{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+    a.navlink:hover{background:rgba(255,255,255,0.06)}
+    main{display:grid;grid-template-columns:1fr;gap:18px}
+    .hero{background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 8px 20px rgba(46,73,54,0.06);display:flex;gap:20px;align-items:center}
+    .hero img{width:220px;height:140px;object-fit:cover;border-radius:10px}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin:6px 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.04)}
+    .card h3{margin:0 0 8px}
+    ul.simple{padding-left:18px;margin:6px 0;color:var(--muted)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:110px;object-fit:cover;border-radius:8px}
+    .quiz .q{margin-bottom:12px}
+    footer{margin:30px 0 60px;text-align:center;color:var(--muted)}
+    /* responsive */
+    @media (max-width:800px){
+      .grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .hero{flex-direction:column;align-items:flex-start}
+      nav{display:none}
+    }
+    /* small helper */
+    .btn{display:inline-block;padding:8px 12px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+    .muted{color:var(--muted);font-size:0.95rem}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">PR</div>
+        <div>
+          <div style="font-weight:800">ПРИРОДА</div>
+          <div style="font-size:0.85rem;opacity:0.9">Навчально-пізнавальний сайт</div>
+        </div>
+      </div>
+      <nav>
+        <div class="menu">
+          <a class="navlink" href="#home">Головна</a>
+          <a class="navlink" href="#plants">Рослини</a>
+          <a class="navlink" href="#animals">Тварини</a>
+          <a class="navlink" href="#ecology">Екологія</a>
+          <a class="navlink" href="#gallery">Галерея</a>
+          <a class="navlink" href="#quiz">Тест</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div style="flex:1">
+        <h1>Вивчай природу. Бережи довкілля.</h1>
+        <p class="lead">Короткі статті про рослини й тварин, практичні поради з екології й цікаві факти — для учнів, вчителів і всіх, хто любить природу.</p>
+        <p class="muted">З цього сайту ти можеш: дізнатися про рідкісні види, знайти ідеї для класного проєкту та пройти невеликий тест.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="природа">
+    </section>
+
+    <div class="grid">
+      <article id="plants" class="card">
+        <h3>Рослини</h3>
+        <p class="muted">Короткі описи поширених та рідкісних рослин України.</p>
+        <ul class="simple">
+          <li><strong>Дуб звичайний</strong> — велике листяне дерево, важливе для лісів.</li>
+          <li><strong>Маки</strong> — польові квіти, часто ростуть на узліссях.</li>
+          <li><strong>Верба</strong> — характеризується гнучкими гілками, цвіте рано весною.</li>
+        </ul>
+        <p style="margin-top:8px"><a class="btn" href="#gallery">Переглянути фотогалерею</a></p>
+      </article>
+
+      <article id="animals" class="card">
+        <h3>Тварини</h3>
+        <p class="muted">Інформація про тварин, їх середовище існування та захист.</p>
+        <ul class="simple">
+          <li><strong>Ведмідь бурий</strong> — живе в глибоких лісах, потребує великих територій.</li>
+          <li><strong>Лелека білий</strong> — пернатий довготривалий гніздовий вид.</li>
+          <li><strong>Бджоли</strong> — запилювачі, важливі для сільського господарства.</li>
+        </ul>
+      </article>
+
+      <section id="ecology" class="card">
+        <h3>Екологія</h3>
+        <p class="muted">Головні проблеми та прості кроки, які може зробити кожен.</p>
+        <ul class="simple">
+          <li>Зміна клімату: зменшення шкідливих викидів.</li>
+          <li>Забруднення: сортування сміття і зменшення пластику.</li>
+          <li>Охорона біорізноманіття: захист місць існування.</li>
+        </ul>
+        <p style="margin-top:8px"><strong>Поради:</strong> не викидати сміття в лісі, використовувати менше пластику, садити місцеві рослини.</p>
+      </section>
+
+      <aside class="card">
+        <h3>Проєкт для класу</h3>
+        <p class="muted">Ідея: «Міні-проєкт — дослідження місцевої флори»</p>
+        <ol class="simple">
+          <li>Вибрати ділянку (парк/шкільний газон).</li>
+          <li>Зробити фотозвіт рослин і підписати види.</li>
+          <li>Підготувати презентацію і поради зі збереження.</li>
+        </ol>
+      </aside>
+    </div>
+
+    <section id="gallery" class="card">
+      <h3>Галерея</h3>
+      <div class="gallery" aria-hidden="false">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="ліс">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="квітка">
+        <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=800&q=60" alt="річка">
+        <img src="https://images.unsplash.com/photo-1433854304641-677293f02f40?auto=format&fit=crop&w=800&q=60" alt="птах">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="квітка2">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="пейзаж">
+      </div>
+    </section>
+
+    <section id="quiz" class="card quiz">
+      <h3>Короткий тест — перевір свої знання</h3>
+      <div id="q1" class="q">
+        <div><strong>1.</strong> Що краще зробити при відпочинку в лісі?</div>
+        <label><input type="radio" name="q1" value="a"> залишити сміття</label><br>
+        <label><input type="radio" name="q1" value="b"> забрати сміття з собою</label>
+      </div>
+
+      <div id="q2" class="q">
+        <div><strong>2.</strong> Хто з перелічених є запилювачем?</div>
+        <label><input type="radio" name="q2" value="a"> ведмідь</label><br>
+        <label><input type="radio" name="q2" value="b"> бджола</label>
+      </div>
+
+      <p><button onclick="checkQuiz()" class="btn">Перевірити</button></p>
+      <p id="result" class="muted"></p>
+    </section>
+
+    <section class="card">
+      <h3>Контакти</h3>
+      <p class="muted">Контакт для вчителя/керівника проєкту: example@school.edu (замініть на реальний)</p>
+      <p>Хочеш змінити текст або додати свої фотографії — просто відкрий файл у будь-якому текстовому редакторі й відредагуй.</p>
+    </section>
+
+    <footer>
+      <p class="muted">© 2025 Навчально-пізнавальний сайт «ПРИРОДА». Створено для шкільного проєкту.</p>
+    </footer>
+  </main>
+
+  <script>
+    function checkQuiz(){
+      const a1 = document.querySelector('input[name=q1]:checked');
+      const a2 = document.querySelector('input[name=q2]:checked');
+      let score = 0;
+      if(a1 && a1.value==='b') score++;
+      if(a2 && a2.value==='b') score++;
+      const out = document.getElementById('result');
+      if(!a1 || !a2){ out.textContent = 'Будь ласка, відповідай на всі питання.'; return; }
+      out.textContent = `Твій результат: ${score}/2. ${score===2? 'Чудово!': score===1? 'Добре, але можна краще.':'Потрібно повторити матеріал.'}`
+    }
+  </script>
+</body>
+</html>
